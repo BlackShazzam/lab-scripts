@@ -1,0 +1,23 @@
+# Python cache and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment / virtualenv
+.env
+.venv/
+env/
+venv/
+
+# Logs and temp files
+*.log
+*.tmp
+*.bak
+*.swp
+
+# System / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

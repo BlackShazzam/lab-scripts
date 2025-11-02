@@ -1,0 +1,10 @@
+2025-08-22 12:01:12 INFO User 'alice' logged in from 192.168.1.10
+2025-08-22 12:03:45 WARNING Failed login attempt for user 'root' from 203.0.113.55
+2025-08-22 12:04:10 WARNING Failed login attempt for user 'root' from 203.0.113.55
+2025-08-22 12:04:32 WARNING Failed login attempt for user 'root' from 203.0.113.55
+2025-08-22 12:05:01 ERROR Unauthorized access to '/etc/shadow' by user 'unknown'
+2025-08-22 12:06:20 INFO File 'report.pdf' uploaded by 'bob'
+2025-08-22 12:07:55 ERROR Malware signature detected in file 'invoice.exe' uploaded by 'charlie'
+2025-08-22 12:10:14 INFO User 'bob' logged out
+2025-08-22 12:15:40 WARNING Disk usage at 92% on /var/log
+2025-08-22 12:20:03 INFO User 'admin' changed password
